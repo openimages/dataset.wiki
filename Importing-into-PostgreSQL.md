@@ -5,6 +5,8 @@ To import the annotations into PostgreSQL, connect to the Postgres server with p
 ```
 postgres=# CREATE DATABASE openimages;
 CREATE DATABASE
+postgres=# \c openimages
+You are now connected to database "openimages" as user "username".
 postgres=# CREATE TABLE Images (
   ImageID VARCHAR,
   Subset VARCHAR,
