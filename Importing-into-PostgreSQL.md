@@ -9,7 +9,7 @@ postgres=# CREATE TABLE Images (ImageID VARCHAR, Subset VARCHAR, OriginalURL VAR
 CREATE TABLE
 postgres=# COPY Images FROM 'images_2016_08/validation/images.csv' DELIMITER ',' CSV HEADER;
 COPY 167056
-postgres=# COPY Images FROM '/home/krasin/v2/images_2016_08/train/images.csv' DELIMITER ',' CSV HEADER;
+postgres=# COPY Images FROM 'images_2016_08/train/images.csv' DELIMITER ',' CSV HEADER;
 COPY 9011219
 ```
 
