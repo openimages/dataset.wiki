@@ -42,15 +42,15 @@ Now, let's load the data from the CSV files:
 ```sql
 openimages=> \COPY Images FROM 'images_2016_08/validation/images.csv' DELIMITER ',' CSV HEADER
 COPY 167056
-postgres=# \COPY Images FROM 'images_2016_08/train/images.csv' DELIMITER ',' CSV HEADER;
+openimages=> \COPY Images FROM 'images_2016_08/train/images.csv' DELIMITER ',' CSV HEADER;
 COPY 9011219
 openimages=> \COPY Dict FROM 'dict.csv' DELIMITER ',' CSV;
 COPY 7881
-postgres=# \COPY Labels FROM 'human_ann_2016_08/validation/labels.csv' DELIMITER ',' CSV HEADER;
+openimages=> \COPY Labels FROM 'human_ann_2016_08/validation/labels.csv' DELIMITER ',' CSV HEADER;
 COPY 1741384
-postgres=# \COPY Labels FROM 'machine_ann_2016_08/validation/labels.csv' DELIMITER ',' CSV HEADER;
+openimages=> \COPY Labels FROM 'machine_ann_2016_08/validation/labels.csv' DELIMITER ',' CSV HEADER;
 COPY 2060220
-postgres=# \COPY Labels FROM 'machine_ann_2016_08/train/labels.csv' DELIMITER ',' CSV HEADER;
+openimages=> \COPY Labels FROM 'machine_ann_2016_08/train/labels.csv' DELIMITER ',' CSV HEADER;
 COPY 79196415
 ```
 
@@ -59,7 +59,7 @@ The last command above will take more than 25 minutes. It's normal for the numbe
 You can now verify that import was successful:
 
 ```sql
-postgres=# SELECT Subset, count(*) FROM Images GROUP BY Subset;
+openimages=> SELECT Subset, count(*) FROM Images GROUP BY Subset;
    subset   |  count  
 ------------+---------
  train      | 9011219
