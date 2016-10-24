@@ -20,6 +20,7 @@ openimages=> CREATE TABLE Images (
   Title VARCHAR,
   OriginalSize BIGINT,
   OriginalMD5 VARCHAR,
+  Thumbnail300KURL VARCHAR,
   PRIMARY KEY(ImageID)
 );
 openimages=> CREATE TABLE Dict (
