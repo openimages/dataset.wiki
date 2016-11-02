@@ -6,14 +6,13 @@ In order to run the pretrained Inception v3 classifier, the following steps are 
 
 ```
 $ tools/download_data.sh
-...
-2016-11-02 14:47:06 (46.5 MB/s) - ‘model_2016_08.tar.gz’ saved [595645095/595645095]
 ```
 
 3. (optional) Download a cat image.
 
 ```
-$ wget -O /tmp/cat.jpg https://farm6.staticflickr.com/5470/9372235876_d7d69f1790_b.jpg
+$ wget -O /tmp/cat.jpg \
+https://farm6.staticflickr.com/5470/9372235876_d7d69f1790_b.jpg
 ```
 
 4. Run the inference script on an image:
