@@ -1,6 +1,6 @@
 In order to run the pretrained Inception v3 classifier, the following steps are required:
 
-1. [Install TensorFlow](https://www.tensorflow.org/versions/r0.11/get_started/os_setup.html) and make sure Python knows how to find it (for example, if [Virtualenv](https://www.tensorflow.org/versions/r0.11/get_started/os_setup.html#virtualenv-installation) is used, the terminal session needs to be activated with it.
+1. [Install TensorFlow](https://www.tensorflow.org/versions/r0.11/get_started/os_setup.html) and make sure Python knows how to find it. For example, if [Virtualenv](https://www.tensorflow.org/versions/r0.11/get_started/os_setup.html#virtualenv-installation) is used, the terminal session needs to be activated with it.
 
 2. Download the checkpoint:
 
