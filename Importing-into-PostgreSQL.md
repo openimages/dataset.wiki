@@ -4,6 +4,8 @@ To import the annotations into PostgreSQL, connect to the Postgres server with p
 
 **Note:** this is a work in progress, and it's known to be incomplete and suboptimal. Suggestions to improve it are very welcome!
 
+**Note** an alternative to using a local database would be to [use BigQuery](https://cloud.google.com/bigquery/public-data/openimages) that already has the annotations hosted as a part of [Public Datasets](https://cloud.google.com/bigquery/public-data/) program.
+
 ```sql
 postgres=# CREATE DATABASE openimages;
 CREATE DATABASE
